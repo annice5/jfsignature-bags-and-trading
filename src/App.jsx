@@ -1,3 +1,4 @@
+import React from "react";
 import { createBrowserRouter, Router, RouterProvider } from "react-router-dom";
 import RootLayout from "./layout/rootLayout";
 import Home from "./components/pages/home";
